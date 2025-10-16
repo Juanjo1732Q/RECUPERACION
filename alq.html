@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alquiler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1> AutoRent</h1>
+        <img src="https://energycouncil.com/wp-content/uploads/Autorent.png" alt="Logo">
+        <p> Compre miles de automóviles de lujo, exóticos y clásicos </p>
+        <nav>
+            <a href="index.html"> Inicio </a>
+            <a href="veh.html"> Nuestras Referencias</a>
+            <a href="alq.html"> Renta Vehiculos</a>
+            <a href="com.html"> Contactos/Reserva</a>
+        </nav>
+    </header>
+    <h2>Solicita tu vehículo</h2>
+<form>
+  <label for="nombre">Nombre completo:</label><br>
+  <input type="text" id="nombre" name="nombre" required><br><br>
+
+  <label for="correo">Correo electrónico:</label><br>
+  <input type="email" id="correo" name="correo" required><br><br>
+
+  <label for="vehiculo">Tipo de vehículo:</label><br>
+  <select id="vehiculo" name="vehiculo" required>
+    <option value="">-- Selecciona --</option>
+    <option value="max">Mazda CX-90</option>
+    <option value="toy">Toyota Land Cruiser Prado</option>
+    <option value="ch">Chevrolet Tahoe</option>
+    <option value="pkia">Kia Picanto</option>
+  </select><br><br>
+
+  <label for="fecha-alquiler">Fecha de alquiler:</label><br>
+  <input type="date" id="fecha-alquiler" name="fecha-alquiler" required><br><br>
+
+  <label for="fecha-devolucion">Fecha de devolución:</label><br>
+  <input type="date" id="fecha-devolucion" name="fecha-devolucion" required><br><br>
+
+  <label for="comentarios">Comentarios o requerimientos adicionales:</label><br>
+  <textarea id="comentarios" name="comentarios" rows="4" cols="40"></textarea><br><br>
+
+  <input type="submit" value="Enviar solicitud">
+</form>
+<footer>
+    <p>&copy; 2025 AutoRent</p>
+  </footer>
+    
+</body>
+</html>
